@@ -1,0 +1,105 @@
+-- Tableau Visualizations Assignment Solution
+-- Dataset: Retail_Dataset
+-- PwSkills
+
+-- Task 1: Category Performance Analysis
+-- Business Need: Identify highest revenue category
+-- Answer:
+-- Chart Type: Bar Chart
+-- Rows: Category
+-- Columns: Sales
+-- Aggregation: SUM(Sales)
+-- Insight:
+-- The category with the tallest bar represents the highest revenue generator.
+
+-- Task 2: Sales Trend Analysis
+-- Business Need: Analyze monthly sales trend
+-- Answer:
+-- Chart Type: Line Chart
+-- Columns: Order Date (Month)
+-- Rows: Sales
+-- Aggregation: SUM(Sales)
+-- Insight:
+-- Helps identify peak months and slow sales periods for planning inventory and promotions.
+
+-- Task 3: Regional Contribution Analysis
+-- Business Need: Identify region contribution
+-- Answer:
+-- Chart Type: Pie Chart or Bar Chart
+-- Dimension: Region
+-- Measure: Sales (SUM)
+-- Insight:
+-- Region with highest percentage contribution drives maximum sales.
+
+-- Task 4: Profitability Investigation
+-- Business Need: Identify loss-making or low-profit orders
+-- Answer:
+-- Chart Type: Scatter Plot
+-- X-axis: Sales
+-- Y-axis: Profit
+-- Detail: Order ID or Sub-Category
+-- Insight:
+-- Points below zero profit line indicate loss-making transactions.
+
+-- Task 5: Business Growth Evaluation
+-- Business Need: Evaluate growth over time
+-- Answer:
+-- Chart Type: Line Chart (Cumulative Sales)
+-- Calculation: Running Total of Sales
+-- Columns: Order Date
+-- Rows: Running SUM(Sales)
+-- Insight:
+-- Upward trend shows business growth over time.
+
+-- Task 6: Category vs Region Performance
+-- Business Need: Compare performance across regions
+-- Answer:
+-- Chart Type: Stacked Bar Chart
+-- Rows: Region
+-- Columns: Sales
+-- Color: Category
+-- Insight:
+-- Shows which categories perform well in each region.
+
+-- Task 7: Product Prioritization
+-- Business Need: Identify priority products
+-- Answer:
+-- Chart Type: Bubble Chart or Scatter Plot
+-- Axes: Sales vs Profit
+-- Size: Quantity
+-- Detail: Product or Sub-Category
+-- Insight:
+-- Products with high sales, high profit, and high quantity are priority products.
+
+-- Task 8: Executive Dashboard Creation
+-- Business Need: Create interactive dashboard
+-- Answer:
+-- Include:
+-- 1. Sales by Category (Bar Chart)
+-- 2. Sales Trend (Line Chart)
+-- 3. Region-wise Sales (Pie/Bar Chart)
+-- Add Filters:
+-- Region, Category
+-- Result:
+-- Interactive dashboard for decision-making.
+
+-- Q9: Chart Selection Justification
+-- Answer:
+-- Bar Chart: Best for comparing categories.
+-- Line Chart: Best for time-based trends.
+-- Pie Chart: Best for showing proportions.
+-- Scatter Plot: Best for identifying relationships and outliers.
+-- Different charts are used based on the type of analysis required.
+
+-- Q10: Business Insight Summary
+-- Answer:
+
+-- Insight 1:
+-- Certain categories generate high sales but low profit.
+-- Business Action:
+-- Optimize pricing or reduce costs in those categories.
+
+-- Insight 2:
+-- Some regions contribute less to total sales.
+-- Business Action:
+-- Increase marketing or improve distribution in weak regions.
